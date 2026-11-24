@@ -172,15 +172,6 @@
       "notes": "really really really want"
     },
     {
-      "id": "1f919160-4e64-430c-bb3a-52cb62dceefa",
-      "kid": "Max",
-      "name": "AR15 Model - Thin Blue Line/SWAT",
-      "url": "https://www.goatguns.com/products/ar15-swat-model",
-      "price": "",
-      "priority": "Really want",
-      "notes": ""
-    },
-    {
       "id": "a7768ff0-6433-406c-bab2-3747a2db1757",
       "kid": "Zak",
       "name": "Youth Minnesota United FC Michael Boxall adidas Black 2026 The Decade Kit Replica Jersey",
@@ -296,6 +287,141 @@
       "price": "",
       "priority": "Really want",
       "notes": "color Pulse Mint / Night Navy / Solar Lemon\nsize 9.5"
+    },
+    {
+      "id": "506a8df0-1c73-4cbf-8a8f-bee3a9b63c76",
+      "kid": "Max",
+      "name": "TEKKERS Air 2-in-1",
+      "url": "https://quickplaysport.us/products/tekkers-air-soccer-rebounder",
+      "price": "",
+      "priority": "Really want",
+      "notes": ""
+    },
+    {
+      "id": "370507fb-f3f5-45ff-a0b2-3d4adb8b0108",
+      "kid": "Max",
+      "name": "TARGET SAX 2-in-1",
+      "url": "https://quickplaysport.us/products/target-sax-2-in-1-goal-target-ball-bag",
+      "price": "",
+      "priority": "Really want",
+      "notes": ""
+    },
+    {
+      "id": "ea90b7ff-b6d5-4944-bea2-b972623188b5",
+      "kid": "Max",
+      "name": "Grind Bundle",
+      "url": "https://www.flairfutbol.com/products/grind-bundle?variant=54553038160140&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&glid=CjwKCAjwxpvXBhASEiwAue4B4eQT2P13Sry-f-ter22bsg_Dpil318hSz-Yvp9qeGIGZszvx9K_UfxoC1nkQAvD_BwE&tw_source=google&tw_adid=780646645816&tw_campaign=23174024382&tw_kwdid=pla-293946777986&gad_source=1&gad_campaignid=23174024382&gbraid=0AAAAA9VtXZNj3KC15CjoVgBNkdq0oAh2l&gclid=CjwKCAjwxpvXBhASEiwAue4B4eQT2P13Sry-f-ter22bsg_Dpil318hSz-Yvp9qeGIGZszvx9K_UfxoC1nkQAvD_BwE",
+      "price": "",
+      "priority": "Really want",
+      "notes": "medium"
+    },
+    {
+      "id": "2bc3af56-837e-43f6-8035-dbb279a75fa5",
+      "kid": "Max",
+      "name": "Ball Launcher Trainer - Soccer Ball Delivery Machine [Auto Feeder & Speed Boost Plug In Upgrade]",
+      "url": "https://www.forza.com/us/ball-launcher-trainer-football-delivery-machine+goal_weights-Yes+optional_extra_one-Yes?gad_source=1&gad_campaignid=23550571586&gbraid=0AAAABCv_1yaeuGPGXx4AgIk5HZHXVpEDI&gclid=CjwKCAjwxpvXBhASEiwAue4B4cloND1ioEOObPpYDw2cK8HHl0-2RlTqOoTEtS3x0YM-louA2Y1ZMBoCF5cQAvD_BwE",
+      "price": "2999.99",
+      "priority": "Really want",
+      "notes": ""
+    },
+    {
+      "id": "38124b8d-a466-4dea-824e-99e3e0d2e31f",
+      "kid": "Max",
+      "name": "RXTR Pro Coach Soccer",
+      "url": "https://quickplaysport.us/products/rxtr-pro-coach",
+      "price": "",
+      "priority": "Really want",
+      "notes": ""
+    },
+    {
+      "id": "6225b400-4eeb-4d8e-8c34-496d9998a51c",
+      "kid": "Max",
+      "name": "Nike Men's Brazil Neymar JR. Away Stadium Jersey 2026 (Old Royal/Black)",
+      "url": "https://soccerwearhouse.com/products/nike-mens-brazil-neymar-jr-away-stadium-jersey-2026-old-royal-black?variant=45021893197939&country=US&currency=USD&utm_medium=product_sync&utm_source=google&utm_content=sag_organic&utm_campaign=sag_organic&cmp_id=2035900017&adg_id=78803944544&kwd=&device=c&gad_source=1&gad_campaignid=2035900017&gbraid=0AAAAADmqHy7NtOfh19GqBW41zNaTx3ho7&gclid=CjwKCAjwxpvXBhASEiwAue4B4bKmtj8jyhLrV922_uPgkmNcDbmmTP8dUUVPdCilZ59iQBAEXmZwQxoCFEoQAvD_BwE",
+      "price": "135",
+      "priority": "Really want",
+      "notes": "Adult Medium"
+    },
+    {
+      "id": "c38a70f9-5c0d-4e96-9d11-aa11e15def15",
+      "kid": "Zak",
+      "name": "RPG Model goat gun",
+      "url": "https://www.goatguns.com/products/mini-rpg",
+      "price": "59.99",
+      "priority": "Would love",
+      "notes": ""
+    },
+    {
+      "id": "75d95260-d5b3-4a27-bb50-20f2ba15702c",
+      "kid": "Zak",
+      "name": "AR15 Model - Thin Blue Line/SWAT",
+      "url": "https://www.goatguns.com/products/ar15-swat-model",
+      "price": "59.99",
+      "priority": "Would love",
+      "notes": ""
+    },
+    {
+      "id": "0cabb722-a7ab-4e90-a853-aab407a77699",
+      "kid": "Zak",
+      "name": "LEGO® Technic NASA Artemis Space Launch System Rocket 42221 Building Set",
+      "url": "https://www.scheels.com/p/67341942440?store=&cq_src=google_ads&cq_cmp=22887384418&cq_con=192760755257&cq_term=&cq_med=pla&cq_plac=&cq_net=g&cq_pos=&cq_plt=gp&gad_source=1&gad_campaignid=22887384418&gclid=CjwKCAjwxpvXBhASEiwAue4B4bN8z6ZS5X2KedyXD3k7nVRXFAOqrtWbm3KCEDw1mH1iaPgZIfkx5RoCUHwQAvD_BwE",
+      "price": "59.99",
+      "priority": "Would love",
+      "notes": ""
+    },
+    {
+      "id": "7312848e-3d1e-4034-b1a1-c8295d8a2fe7",
+      "kid": "Zak",
+      "name": "LEGO® Technic Ducati Panigale V4 S Motorcycle 42202 Building Set",
+      "url": "https://www.scheels.com/p/67341940547?store=&cq_src=google_ads&cq_cmp=22887384418&cq_con=192760740377&cq_term=&cq_med=pla&cq_plac=&cq_net=g&cq_pos=&cq_plt=gp&gad_source=1&gad_campaignid=22887384418&gclid=CjwKCAjwxpvXBhASEiwAue4B4Rzd2lJ23YppHKOPVxcx0eBJumEIpunxuSVP-rcp0wYP9MF6_-1VahoC9nkQAvD_BwE",
+      "price": "159.99",
+      "priority": "Would love",
+      "notes": ""
+    },
+    {
+      "id": "9b543eb3-0592-4c52-b2b4-945cd4b82fda",
+      "kid": "Zak",
+      "name": "LEGO® Technic Ducati Desmo450 MX Factory Motorcycle 42238 Building Set",
+      "url": "https://www.scheels.com/p/67341942455?store=&cq_src=google_ads&cq_cmp=22887384418&cq_con=192760755257&cq_term=&cq_med=pla&cq_plac=&cq_net=g&cq_pos=&cq_plt=gp&gad_source=1&gad_campaignid=22887384418&gclid=CjwKCAjwxpvXBhASEiwAue4B4awqykMBQhqJY2jJp0bIGDL3j4NZJJQbumKOleAs7pN8C_UdPP-gJRoCwmIQAvD_BwE",
+      "price": "49.99",
+      "priority": "Would love",
+      "notes": ""
+    },
+    {
+      "id": "8dec5946-d69b-4445-b924-88bb82dc7a7f",
+      "kid": "Zak",
+      "name": "GOAT USA Boys' OG Winter Hat",
+      "url": "https://www.dickssportinggoods.com/p/goat-usa-boys-og-winter-hat-26goaycasumur5jqrirj8/26goaycasumur5jqrirj8?recid=DS_PDP_pdplanding_0",
+      "price": "30.00",
+      "priority": "Really want",
+      "notes": "Bellwether Blue"
+    },
+    {
+      "id": "ef392bd1-ca75-443c-b404-48c7c2395ddb",
+      "kid": "Zak",
+      "name": "Kids' GOAT USA OG Hoodie",
+      "url": "https://www.scheels.com/p/84027960857?store=&cq_src=google_ads&cq_cmp=22653141096&cq_con=195740659620&cq_term=&cq_med=pla&cq_plac=&cq_net=g&cq_pos=&cq_plt=gp&gad_source=4&gad_campaignid=22653141096&gclid=CjwKCAiA5Y_YBhBbEiwAK5Dl7bI9nIIlHKAN5Dx_c9yjPIWI18SgTgeAdteikJ2nTWkUDZ_YnZ8p3BoCTvoQAvD_BwE",
+      "price": "65.00",
+      "priority": "Would love",
+      "notes": "Carolina Blue"
+    },
+    {
+      "id": "6029fa79-9ecb-48d5-8177-038cbd04ab25",
+      "kid": "Zak",
+      "name": "GOAT USA Cookie Pajama Pants - Youth",
+      "url": "https://www.dickssportinggoods.com/p/goat-usa-cookie-pajama-pants-youth-25goaycasuckspjmpncce/25goaycasuckspjmpncce?sku=27030836&camp=CSE:DSG_2407060201675_pla_aud-1920495897288:pla-2407060201675_167471153408_21254808142&segment=&gclsrc=aw.ds&gad_source=4&gad_campaignid=21254808142&gbraid=0AAAAADv4bTb1UqLPdvTnRPmbxxKE84Uui&gclid=CjwKCAiA5Y_YBhBbEiwAK5Dl7aGs6k_tJNCF674CWwWGgpRv3fs75dcLp4tQUKQkdbmAFjsiSlvAehoCyd0QAvD_BwE",
+      "price": "45.00",
+      "priority": "Would love",
+      "notes": "large"
+    },
+    {
+      "id": "18c40117-cac3-4cf3-badd-5ccfeebaf637",
+      "kid": "Zak",
+      "name": "GOAT USA Signature All-Over-Print Pajama Pants - Youth",
+      "url": "https://www.dickssportinggoods.com/p/goat-usa-signature-all-over-print-pajama-pants-youth-25goaycasusgntrppjaed/25goaycasusgntrppjaed?sku=27030855&camp=CSE:DSG_2407060201675_pla_aud-1920495897288:pla-2407060201675_167471153408_21254808142&segment=&gclsrc=aw.ds&gad_source=4&gad_campaignid=21254808142&gbraid=0AAAAADv4bTb1UqLPdvTnRPmbxxKE84Uui&gclid=CjwKCAiA5Y_YBhBbEiwAK5Dl7RguVWeKiaTEsyvnpVaIO2aANXYjnpOqLQKDB5BnyVuVuPWKGdQiqxoCwp0QAvD_BwE",
+      "price": "45.00",
+      "priority": "Would love",
+      "notes": "large"
     }
   ],
   "links": {
